@@ -67,7 +67,7 @@ def test_bean_and_bloom_cart_is_1059_cents():
 
 ## O que eu aprendi
 - Dirigir IA é algo bem diferente da velha rotina manual
-- Preciso continuar fazendo a mesma inspeção que fazia quando era meu próprio código
+- Preciso mater o rigor na inspeção para garantir bom código
 
 ---
 Lucas C. Rodrigues · https://www.linkedin.com/in/lucas-rodrigues-android
